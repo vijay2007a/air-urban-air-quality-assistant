@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+public/cesium
+.env.local
+.env
+.vercel
+e2e/shots
